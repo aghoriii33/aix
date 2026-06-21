@@ -32,7 +32,7 @@ jobs:
 
       - name: Build Web
         # The base-href MUST match your repository name (case-sensitive) with surrounding slashes
-        run: flutter build web --release --base-href /JARVIES/
+        run: flutter build web --release --base-href /aix/
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
