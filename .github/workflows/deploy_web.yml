@@ -30,6 +30,11 @@ jobs:
       - name: Create Web Platform Folders
         run: flutter create --project-name ai_wave --platforms web .
 
+      - name: Create Missing Assets for Build
+        run: |
+          mkdir -p assets/images assets/animations
+          touch .env
+
       - name: Build Web
         # The base-href MUST match your repository name (case-sensitive) with surrounding slashes
         run: flutter build web --release --base-href /aix/
